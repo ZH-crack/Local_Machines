@@ -349,6 +349,8 @@ http://10.0.2.18:1001/admin/
   jane@zcompany:~$ ls -la /usr/suid_shell 
   -rwsr-xr-x 1 root root 8526 Sep 20  2024 /usr/suid_shell
   jane@zcompany:/home/user$cat suid_shell.c
+```
+```c
   #include <stdio.h>
   #include <stdlib.h>
 
