@@ -121,6 +121,7 @@
 ```
 Посмотрим директорию /hidden:
 Вот что на странице разработчика
+```php
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -166,6 +167,8 @@
     </pre>
 </body>
 </html>
+```
+
 Скачаем wh1t3R.jpg и посмотрим её метаданные:
 ```bash
   exiftool wh1t3R.jpg
