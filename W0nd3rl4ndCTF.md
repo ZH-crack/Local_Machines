@@ -4,7 +4,7 @@
 
 1.Находим IP адрес жертвы:
 ```bash
-  sudo netdiscover -r 10.0.2.15
+  sudo netdiscover -r 10.0.2.0/24
 ```
 10.0.2.22
 
